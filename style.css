@@ -1,0 +1,361 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#header{
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    justify-content: space-around;
+}
+#logo{
+    height: 70%;
+}
+#logo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#login{
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+}
+#login:hover{
+    background-color: lightblue;
+}
+.icon{
+    padding: 10px;
+    border-radius: 50%;
+}
+.icon:hover{
+    background-color: lightblue;
+}
+.texts{
+    color: rgba(9, 5, 57, 0.322);
+    display: flex;
+}
+#try{
+    background-color: green;
+    padding: 10px;
+    color: white;
+}
+#try:hover{
+    color: rgba(0, 128, 0, 0.549);
+}
+.texts:hover{
+    color: rgb(38, 86, 207);
+}
+#contact{
+    display: flex;
+    align-items: center;
+    font-weight: lighter;
+}
+#fakeheader{
+    height: 10vh;
+    width: 100%;
+}
+#page1{
+    height: 90%;
+    width: 100%;
+}
+#content{
+    width: 100%;
+    height: 76%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#box1{
+    height: 90%;
+    width: 47%;
+    background-color: white;
+}
+#box2{
+    height: 100%;
+    width: 47%;
+    background-color: rgba(112, 2, 2, 0.304);
+}
+#container img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+#container{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+#card{
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-left: 20px;
+    margin-top: 50px;
+    opacity: 0.7;
+    height: 230px;
+    width: 400px;
+    border: 1px solid white;
+    border-radius: 20px;
+    background-color: blue;
+}
+#heading{
+    width: 100%;
+    height: 16%;
+    align-items: center;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    color: rgb(3, 3, 104);
+}
+#heading h1{
+    font-weight: 400;
+}
+#box1 h1{
+    font-weight: 400;
+    color: rgb(1, 1, 105);
+    font-size: 50px;
+    margin: 20px 10px;
+    font: optional;
+}
+#box1 p{
+    font-size: large;
+    margin: 20px 10px;
+    font-weight: lighter;
+}
+#btns{
+    display: flex;
+}
+#btn1{
+    width: 28%;
+    padding: 10px 20px;
+    background-color: rgb(2, 137, 182);
+    color: white;
+    margin: 10px;
+    border-radius: 5px;
+}
+#btn1:hover{
+    background-color: rgb(8, 8, 90);
+}
+#btn2:hover{
+    background-color: rgb(192, 223, 234);
+    color: blue;
+    border-color: blue;
+}
+#btn2{
+    border-radius: 5px;
+    margin: 10px;
+    text-align: center;
+    width: 28%;
+    padding: 10px 20px;
+    color: rgb(2, 137, 182) ;
+    border: 1px solid rgb(2, 137, 182);
+}
+#strip{
+    height: 8%;
+    color: white;
+    background-color: rgb(1, 1, 135);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+#strip u{
+    font-weight: lighter;
+    margin-left: 20px;
+}
+#page2{
+    height: 90%;
+    width: 100%;
+    background-color: white;
+}
+#container2 img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+#container2{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.cards{
+    display: flex;
+    position: absolute;
+    top:0;
+    left: 0;
+    margin-left: 200px;
+}
+#c1{
+    height: 230px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin: 20px 2px;
+}
+#c1 img{
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 20px;
+    height: 35%;
+    width: 100%;
+}
+#c1 h1{
+    color: rgb(3, 3, 118);
+    margin-top: 10px;
+    margin-left: 5px;
+    font-size: medium;
+}
+#c1 h1:hover{
+    color: lightblue;
+}
+#c2 h1:hover{
+    color: lightblue;
+}
+#c3 h1:hover{
+    color: lightblue;
+}
+#c4 h1:hover{
+    color: lightblue;
+}
+#c1 u:hover{
+    color: lightblue;
+}
+#c2 u:hover{
+    color: lightblue;
+}
+#c3 u:hover{
+    color: lightblue;
+}
+#c4 u:hover{
+    color: lightblue;
+}
+#c1 p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    font-size: smaller;
+}
+#c1 u{
+    color: rgb(3, 3, 125);
+    margin-left: 5px;
+}
+#c2{
+    height: 230px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin: 20px 20px;
+    margin-right: 10px;
+}
+#c2 img{
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 20px;
+    height: 35%;
+    width: 100%;
+} 
+#c3 img{
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 20px;
+    height: 35%;
+    width: 100%;
+}
+#c4 img{
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 20px;
+    height: 35%;
+    width: 100%;
+}
+#c2 h1{
+    color: rgb(3, 3, 118);
+    margin-top: 10px;
+    margin-left: 5px;
+    font-size: medium;
+}
+#c3 h1{
+    color: rgb(3, 3, 118);
+    margin-top: 10px;
+    margin-left: 5px;
+    font-size: medium;
+}
+#c4 h1{
+    color: rgb(3, 3, 118);
+    margin-top: 10px;
+    margin-left: 5px;
+    font-size: medium;
+}
+#c2 p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    font-size: smaller;
+}
+#c3 p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    font-size: smaller;
+}
+#c4 p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    font-size: smaller;
+}
+#c2 u{
+    color: rgb(3, 3, 125);
+    margin-left: 5px;
+}
+#c3 u{
+    color: rgb(3, 3, 125);
+    margin-left: 5px;
+}
+#c4 u{
+    color: rgb(3, 3, 125);
+    margin-left: 5px;
+}
+#btn3:hover{
+    background-color: rgb(192, 223, 234);
+    color: blue;
+    border-color: blue;
+}
+#c3{
+    height: 230px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin: 20px 20px;
+}
+#c4{
+    height: 230px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin: 20px 20px;
+}
+#btn3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px solid rgb(12, 129, 168);
+    background-color: white;
+    color: rgb(14, 118, 153);
+    width: 25%;
+    height: 35px;
+}
